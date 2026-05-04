@@ -1,0 +1,21 @@
+<h2>Tarefas</h2>
+
+<button routerLink="/">🏠 Dashboard</button>
+<button routerLink="/nova">➕ Nova Tarefa</button>
+
+<hr>
+
+@for (t of tarefas; track t.id) {
+  <div>
+    <h3>{{ t.titulo }}</h3>
+    <p>{{ t.descricao }}</p>
+
+    <p>{{ t.concluida ? 'O' : 'X' }}</p>
+
+    <button (click)="toggleTarefa(t.id)">Concluir</button>
+    <button (click)="removeTarefa(t.id)">Excluir</button>
+
+    <hr>
+  </div>
+}
+
