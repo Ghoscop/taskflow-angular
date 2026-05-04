@@ -1,0 +1,27 @@
+<h2>Nova Tarefa</h2>
+
+<button routerLink="/">🏠 Dashboard</button>
+<button routerLink="/tarefas">📋 Ver Tarefas</button>
+
+<hr>
+
+<input [(ngModel)]="tarefa.titulo" placeholder="Título">
+
+<textarea [(ngModel)]="tarefa.descricao" placeholder="Descrição"></textarea>
+
+<select [(ngModel)]="tarefa.categoria">
+  <option value="">Categoria</option>
+  @for (c of categorias; track c) {
+    <option [value]="c">{{ c }}</option>
+  }
+</select>
+
+<select [(ngModel)]="tarefa.prioridade">
+  <option value="">Prioridade</option>
+  @for (p of prioridades; track p) {
+    <option [value]="p">{{ p }}</option>
+  }
+</select>
+
+<button (click)="salvarTarefa()">Salvar</button>
+<button routerLink="/tarefas">Cancelar</button>
