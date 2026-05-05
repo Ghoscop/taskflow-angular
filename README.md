@@ -8,7 +8,7 @@ Projeto desenvolvido em Angular 17 para gerenciamento de tarefas.
 - Listar tarefas
 - Marcar como concluída
 - Excluir tarefas
-- Dashboard com estatísticas
+- Dashboard
 
 ## 🧠 Tecnologias
 
